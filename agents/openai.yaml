@@ -1,0 +1,4 @@
+interface:
+  display_name: "Professional Research"
+  short_description: "基于权威文献、专业网站和官方网站生成可追溯证据简报"
+  default_prompt: "Use $professional-research to search professional and official sources, then summarize the evidence in Chinese."
